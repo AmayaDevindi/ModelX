@@ -1,24 +1,24 @@
 symbol,sector,tier,why,volatility,beta,independent_ratio,is_big4_auditor,position_in_52wk_range
-AEL.N0000,Capital Goods,Higher price volatility,position in its 12-month range is above average; board independence is below average,28.33144260357207,1.2910117428695058,0.429,1,0.741
-CIC.X0000,Materials,Higher price volatility,price volatility is above average; sensitivity to market moves is above average,32.59966369458881,1.4421487348694386,1.0,1,0.268
-DIAL.N0000,Telecommunication Services,Higher price volatility,position in its 12-month range is above average; price volatility is above average,29.583173831534904,1.2180942623843733,1.0,1,0.857
-HAYL.N0000,Capital Goods,Higher price volatility,board independence is below average; position in its 12-month range is above average,24.70223581996602,0.9998967132603277,0.364,1,0.61
-SINS.N0000,Retailing,Higher price volatility,sensitivity to market moves is above average; price volatility is above average,38.14369181941709,1.8270570839871916,0.5,1,0.286
-SUN.N0000,"Food, Beverage & Tobacco",Higher price volatility,sensitivity to market moves is above average; price volatility is above average,28.436682376709655,1.325765534605173,0.857,1,0.277
-CFIN.N0000,Diversified Financials,Lower price volatility,position in its 12-month range is below average; Big 4 auditor is above average,25.200497629743126,1.0853080293852002,0.833,1,0.177
-CIC.N0000,Materials,Lower price volatility,board independence is above average; position in its 12-month range is below average,24.72723191592458,1.075777560978451,1.0,1,0.266
-COMB.N0000,Banks,Lower price volatility,price volatility is below average; board independence is above average,18.242438329446443,0.8988133046298827,1.0,1,0.454
-COMB.X0000,Banks,Lower price volatility,board independence is above average; price volatility is below average,18.997912118061993,0.8366849047152943,1.0,1,0.404
-DFCC.N0000,Banks,Lower price volatility,Big 4 auditor is above average; position in its 12-month range is below average,24.730209672208414,1.1045057401930558,0.778,1,0.281
-HHL.N0000,Capital Goods,Lower price volatility,price volatility is below average; Big 4 auditor is above average,21.14478218318934,0.9740348382909964,0.833,1,0.429
-HNB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is above average,16.86205059700697,0.7455121353931978,1.0,1,0.378
-HNB.X0000,Banks ,Lower price volatility,board independence is above average; Big 4 auditor is above average,22.17737018393301,1.0187084520188143,1.0,1,0.4
-JKH.N0000,Capital Goods,Lower price volatility,board independence is above average; position in its 12-month range is below average,21.268128000730886,0.9160016547871175,1.0,1,0.153
-MELS.N0000,Food Beverage & Tobacco,Lower price volatility,position in its 12-month range is above average; price volatility is below average,16.870766977951597,0.6773474418348878,0.889,1,0.893
-NDB.N0000,Banks ,Lower price volatility,position in its 12-month range is below average; sensitivity to market moves is below average,27.00211458022811,0.8269535583423622,0.857,1,0.179
-NTB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is below average,19.188828167818887,0.8456691575120401,0.6,1,0.406
-SAMP.N0000,Banks ,Lower price volatility,price volatility is below average; sensitivity to market moves is below average,17.01423110379381,0.7132611306601093,0.889,1,0.444
-ACL.N0000,Capital Goods,Medium price volatility,Big 4 auditor is below average; board independence is below average,28.270126891801578,1.2166922986914146,0.333,0,0.093
-LIOC.N0000,Energy,Medium price volatility,Big 4 auditor is below average; sensitivity to market moves is below average,17.447181901525184,0.3410689022813395,0.5,0,0.11
-LOLC.N0000,Diversified Financials,Medium price volatility,board independence is below average; position in its 12-month range is below average,21.35528234508297,0.7888267423883513,0.4,1,0.145
-VONE.N0000,Utilities,Medium price volatility,Big 4 auditor is below average; position in its 12-month range is below average,23.445667629318745,1.0999623691332807,0.75,0,0.163
+AEL.N0000,Capital Goods,Higher price volatility,position in its 12-month range is above average; board independence is below average,28.310853174601114,1.290173096526022,0.429,1,0.741
+CIC.X0000,Materials,Higher price volatility,price volatility is above average; sensitivity to market moves is above average,32.59934994005553,1.442735540811133,1.0,1,0.258
+DIAL.N0000,Telecommunication Services,Higher price volatility,position in its 12-month range is above average; price volatility is above average,29.570964551225014,1.2176449614852307,1.0,1,0.857
+HAYL.N0000,Capital Goods,Higher price volatility,board independence is below average; position in its 12-month range is above average,24.695168572344784,0.9995355446378059,0.364,1,0.616
+SINS.N0000,Retailing,Higher price volatility,sensitivity to market moves is above average; price volatility is above average,38.152132308754815,1.828829453073081,0.5,1,0.271
+SUN.N0000,"Food, Beverage & Tobacco",Higher price volatility,sensitivity to market moves is above average; price volatility is above average,28.434478936236662,1.326124724826803,0.857,1,0.277
+CFIN.N0000,Diversified Financials,Lower price volatility,position in its 12-month range is below average; Big 4 auditor is above average,25.1097302926086,1.0896640643936382,0.833,1,0.177
+CIC.N0000,Materials,Lower price volatility,board independence is above average; position in its 12-month range is below average,24.736337451413366,1.0768985003949796,1.0,1,0.252
+COMB.N0000,Banks,Lower price volatility,price volatility is below average; board independence is above average,18.239273339653693,0.9001549229196322,1.0,1,0.476
+COMB.X0000,Banks,Lower price volatility,board independence is above average; price volatility is below average,18.950233406488113,0.8351785521640895,1.0,1,0.382
+DFCC.N0000,Banks,Lower price volatility,Big 4 auditor is above average; position in its 12-month range is below average,24.706757576698983,1.1032950359172364,0.778,1,0.286
+HHL.N0000,Capital Goods,Lower price volatility,price volatility is below average; position in its 12-month range is above average,21.0778078662721,0.9712617952455715,0.833,1,0.451
+HNB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is above average,16.85953480667546,0.7472726695913184,1.0,1,0.359
+HNB.X0000,Banks ,Lower price volatility,board independence is above average; Big 4 auditor is above average,22.179268158927325,1.0185487941479774,1.0,1,0.417
+JKH.N0000,Capital Goods,Lower price volatility,board independence is above average; position in its 12-month range is below average,21.27939536034446,0.9175352643303081,1.0,1,0.186
+MELS.N0000,Food Beverage & Tobacco,Lower price volatility,position in its 12-month range is above average; price volatility is below average,16.97964513173435,0.6790951299163035,0.889,1,0.8
+NDB.N0000,Banks ,Lower price volatility,position in its 12-month range is below average; sensitivity to market moves is below average,26.998520695983313,0.826868778144557,0.857,1,0.175
+NTB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is below average,19.147658393332065,0.8439058144886886,0.6,1,0.417
+SAMP.N0000,Banks ,Lower price volatility,price volatility is below average; sensitivity to market moves is below average,17.032658032987854,0.7132414281827255,0.889,1,0.397
+ACL.N0000,Capital Goods,Medium price volatility,Big 4 auditor is below average; board independence is below average,28.198232912995802,1.2143258363202323,0.333,0,0.092
+LIOC.N0000,Energy,Medium price volatility,Big 4 auditor is below average; sensitivity to market moves is below average,17.450828739194403,0.34071870991585973,0.5,0,0.123
+LOLC.N0000,Diversified Financials,Medium price volatility,board independence is below average; position in its 12-month range is below average,21.381672825748865,0.7894249428770895,0.4,1,0.127
+VONE.N0000,Utilities,Medium price volatility,Big 4 auditor is below average; position in its 12-month range is below average,23.334095633973526,1.097170758645411,0.75,0,0.141
