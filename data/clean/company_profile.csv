@@ -1,24 +1,24 @@
 symbol,sector,auditor,is_big4_auditor,director_count,independent_director_count,independent_ratio,last_price,p12_high,p12_low,position_in_52wk_range
-AEL.N0000,Capital Goods,"KPMG Ford, Rhodes, Thornton & Co. (Chartered Accountants) No.32 A, Sir Mohamed Macan Markar Mawatha, Colombo 03. Tel: +94 11 5426426, Fax: +94 11 2445872.",True,7,3,0.429,82.0,89.4,63.5,0.714
-ACL.N0000,Capital Goods,M/s Pricewaterhouse Coopers,False,6,2,0.333,96.0,260.25,81.1,0.083
-CFIN.N0000,Diversified Financials,"M/s KPMG, Chartered Accountants of 32 A, Sri Mohamed Macan Marker Mawatha, Colombo 03",True,6,5,0.833,212.0,310.0,190.25,0.182
-CIC.N0000,Materials,"Messrs. KPMG Ford, Rhodes, Thornton & Company",True,6,6,1.0,27.4,38.8,24.5,0.203
-CIC.X0000,Materials,"Messrs. KPMG Ford, Rhodes, Thornton & Company",True,6,6,1.0,23.5,30.9,21.2,0.237
-COMB.N0000,Banks,Messrs KPMG,True,9,9,1.0,209.5,235.25,189.0,0.443
-COMB.X0000,Banks,Messrs KPMG,True,9,9,1.0,188.5,210.0,176.25,0.363
-DFCC.N0000,Banks,"Messrs. Ernst & Young, Chartered Accountants",True,9,7,0.778,128.25,163.5,114.5,0.281
-DIAL.N0000,Telecommunication Services,Deloitte Partners,True,7,7,1.0,46.6,50.5,27.5,0.83
-HNB.N0000,Banks ,M/s Ernst & Young,True,9,9,1.0,400.25,460.0,366.75,0.359
-HNB.X0000,Banks ,M/s Ernst & Young,True,9,9,1.0,343.25,404.0,302.75,0.4
-HAYL.N0000,Capital Goods,Messrs Ernst & Young ,True,11,4,0.364,229.5,260.0,180.5,0.616
-HHL.N0000,Capital Goods,Ernst & Young,True,6,5,0.833,31.6,36.7,27.6,0.44
+AEL.N0000,Capital Goods,"KPMG Ford, Rhodes, Thornton & Co. (Chartered Accountants) No.32 A, Sir Mohamed Macan Markar Mawatha, Colombo 03. Tel: +94 11 5426426, Fax: +94 11 2445872.",True,7,3,0.429,81.9,89.4,63.5,0.71
+ACL.N0000,Capital Goods,M/s Pricewaterhouse Coopers,False,6,2,0.333,95.6,258.5,81.1,0.082
+CFIN.N0000,Diversified Financials,"M/s KPMG, Chartered Accountants of 32 A, Sri Mohamed Macan Marker Mawatha, Colombo 03",True,6,5,0.833,209.0,310.0,190.25,0.157
+CIC.N0000,Materials,"Messrs. KPMG Ford, Rhodes, Thornton & Company",True,6,6,1.0,27.3,38.8,24.5,0.196
+CIC.X0000,Materials,"Messrs. KPMG Ford, Rhodes, Thornton & Company",True,6,6,1.0,23.4,30.9,21.2,0.227
+COMB.N0000,Banks,Messrs KPMG,True,9,9,1.0,209.25,235.25,189.0,0.438
+COMB.X0000,Banks,Messrs KPMG,True,9,9,1.0,189.5,210.0,177.75,0.364
+DFCC.N0000,Banks,"Messrs. Ernst & Young, Chartered Accountants",True,10,8,0.8,127.25,163.5,114.5,0.26
+DIAL.N0000,Telecommunication Services,Deloitte Partners,True,7,7,1.0,46.4,50.5,28.9,0.81
+HNB.N0000,Banks ,M/s Ernst & Young,True,9,9,1.0,398.0,460.0,366.75,0.335
+HNB.X0000,Banks ,M/s Ernst & Young,True,9,9,1.0,341.5,404.0,302.75,0.383
+HAYL.N0000,Capital Goods,Messrs Ernst & Young ,True,11,4,0.364,230.25,260.0,187.0,0.592
+HHL.N0000,Capital Goods,Ernst & Young,True,6,5,0.833,31.7,36.7,27.6,0.451
 JKH.N0000,Capital Goods,"Messrs. Ernst & Young,",True,6,6,1.0,18.7,23.4,17.5,0.203
 LIOC.N0000,Energy,BDO Partners - Sri Lanka,False,4,2,0.5,126.0,158.0,121.5,0.123
-LOLC.N0000,Diversified Financials,Deloitte Partners,True,5,2,0.4,401.25,640.0,370.0,0.116
-MELS.N0000,Food Beverage & Tobacco,"Messrs. KPMG, 32A, Sir Mohamed Macan Marker Mawatha, Colombo 03.",True,9,8,0.889,190.0,196.0,158.5,0.84
-NDB.N0000,Banks ,"Messrs KPMG, Chartered accountants",True,7,6,0.857,110.0,159.0,100.5,0.162
-NTB.N0000,Banks ,"Messrs KPMG, Chartered Accountants",True,10,6,0.6,304.5,356.0,268.5,0.411
-SAMP.N0000,Banks ,"Messrs.KPMG, Chartered Accountants",True,9,8,0.889,148.75,167.0,135.5,0.421
-SINS.N0000,Retailing,"Messrs. KPMG Ford, Rhodes, Thornton & Company",True,10,5,0.5,71.5,101.0,61.5,0.253
-SUN.N0000,"Food, Beverage & Tobacco","Messrs. KPMG Ford, Rhodes, Thornton and Company",True,7,6,0.857,29.1,37.4,26.2,0.259
-VONE.N0000,Utilities,Ernst and Young,False,8,6,0.75,88.1,115.0,83.0,0.159
+LOLC.N0000,Diversified Financials,Deloitte Partners,True,5,2,0.4,410.0,640.0,370.0,0.148
+MELS.N0000,Food Beverage & Tobacco,"Messrs. KPMG, 32A, Sir Mohamed Macan Marker Mawatha, Colombo 03.",True,9,8,0.889,192.0,196.0,158.5,0.893
+NDB.N0000,Banks ,"Messrs KPMG, Chartered accountants",True,7,6,0.857,110.25,159.0,100.5,0.167
+NTB.N0000,Banks ,"Messrs KPMG, Chartered Accountants",True,10,6,0.6,304.0,356.0,268.5,0.406
+SAMP.N0000,Banks ,"Messrs.KPMG, Chartered Accountants",True,9,8,0.889,149.0,167.0,135.5,0.429
+SINS.N0000,Retailing,"Messrs. KPMG Ford, Rhodes, Thornton & Company",True,10,5,0.5,72.0,101.0,61.5,0.266
+SUN.N0000,"Food, Beverage & Tobacco","Messrs. KPMG Ford, Rhodes, Thornton and Company",True,7,6,0.857,29.3,37.4,26.2,0.277
+VONE.N0000,Utilities,Ernst and Young,False,8,6,0.75,87.0,115.0,83.0,0.125
