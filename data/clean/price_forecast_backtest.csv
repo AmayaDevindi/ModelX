@@ -1,3 +1,3 @@
 symbol,ar_order,holdout_days,ar_rmse,naive_rmse,ar_mae,naive_mae,winner
-JKH.N0000,1,30,1.1899,0.9896,1.0726,0.8533,naive (no-change)
-COMB.N0000,1,30,14.0017,14.8206,12.0017,12.8,AR
+JKH.N0000,1,30,0.9148,0.7572,0.8063,0.62,naive (no-change)
+COMB.N0000,1,30,14.4837,14.5294,12.708,12.7417,AR
