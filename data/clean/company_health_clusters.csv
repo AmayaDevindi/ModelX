@@ -1,24 +1,24 @@
 symbol,sector,tier,why,volatility,beta,independent_ratio,is_big4_auditor,position_in_52wk_range
-AEL.N0000,Capital Goods,Higher price volatility,board independence is below average; position in its 12-month range is above average,27.66743178884532,1.2723869317526273,0.429,1,0.707
-CIC.X0000,Materials,Higher price volatility,price volatility is above average; sensitivity to market moves is above average,32.181395267460324,1.4594081663322094,1.0,1,0.186
-DIAL.N0000,Telecommunication Services,Higher price volatility,position in its 12-month range is above average; price volatility is above average,30.969841727910918,1.2810496880620006,1.0,1,0.778
-HAYL.N0000,Capital Goods,Higher price volatility,board independence is below average; position in its 12-month range is above average,24.47126874326818,0.9779413447440293,0.364,1,0.507
-OSEA.N0000,Real Estate Management & Development,Higher price volatility,price volatility is above average; sensitivity to market moves is above average,32.60188328901036,1.5195344461487854,0.556,1,0.628
-SINS.N0000,Retailing,Higher price volatility,sensitivity to market moves is above average; price volatility is above average,37.82906079283128,1.8328303167503308,0.5,1,0.205
-SUN.N0000,"Food, Beverage & Tobacco",Higher price volatility,sensitivity to market moves is above average; price volatility is above average,27.368935184729672,1.31083783549797,0.857,1,0.33
-CIC.N0000,Materials,Lower price volatility,position in its 12-month range is below average; board independence is above average,24.604672536438347,1.0767087016265224,1.0,1,0.175
-COMB.N0000,Banks,Lower price volatility,board independence is above average; price volatility is below average,17.81300888993511,0.8832161002123992,1.0,1,0.416
-COMB.X0000,Banks,Lower price volatility,board independence is above average; price volatility is below average,17.540194800208937,0.7963653045209163,1.0,1,0.357
-DFCC.N0000,Banks,Lower price volatility,position in its 12-month range is below average; Big 4 auditor is above average,24.47405621043437,1.101437929568307,0.8,1,0.255
-HHL.N0000,Capital Goods,Lower price volatility,position in its 12-month range is above average; price volatility is below average,20.824638231463737,0.979769050700297,0.833,1,0.536
-HNB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is above average,16.632453494358717,0.7369403913416362,1.0,1,0.346
-HNB.X0000,Banks ,Lower price volatility,board independence is above average; Big 4 auditor is above average,21.828527254887973,1.0120962124183905,1.0,1,0.412
-JKH.N0000,Capital Goods,Lower price volatility,position in its 12-month range is below average; board independence is above average,21.628425487633226,0.9409230219566228,1.0,1,0.136
-LFIN.N0000,Diversified Financials,Lower price volatility,board independence is below average; sensitivity to market moves is below average,21.848454351422177,0.8620325791028468,0.6,1,0.505
-LOLC.N0000,Diversified Financials,Lower price volatility,board independence is below average; position in its 12-month range is below average,21.866211016082868,0.8138135276077116,0.4,1,0.124
-MELS.N0000,Food Beverage & Tobacco,Lower price volatility,position in its 12-month range is above average; price volatility is below average,16.39318442617345,0.6762483985835206,0.889,1,0.927
-NTB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is below average,18.83478049991694,0.8350469937164733,0.6,1,0.423
-SAMP.N0000,Banks ,Lower price volatility,price volatility is below average; sensitivity to market moves is below average,16.710085271845813,0.7021127427701418,0.889,1,0.516
-ACL.N0000,Capital Goods,Medium price volatility,Big 4 auditor is below average; board independence is below average,25.086168539251613,1.1755856993344198,0.333,0,0.555
-CCS.N0000,FOOD BEVERAGE & TOBACCO,Medium price volatility,Big 4 auditor is below average; position in its 12-month range is above average,23.04805197173269,0.8845320461227324,0.714,0,0.522
-LIOC.N0000,Energy,Medium price volatility,Big 4 auditor is below average; sensitivity to market moves is below average,16.99129373713025,0.3285907374613188,0.5,0,0.068
+AEL.N0000,Capital Goods,Higher price volatility,board independence is below average; position in its 12-month range is above average,27.623325561233592,1.269096147521825,0.429,1,0.707
+CIC.X0000,Materials,Higher price volatility,price volatility is above average; sensitivity to market moves is above average,32.19312719054936,1.4649551370989267,1.0,1,0.186
+DIAL.N0000,Telecommunication Services,Higher price volatility,position in its 12-month range is above average; price volatility is above average,31.033764835471,1.2829353867243358,1.0,1,0.778
+HAYL.N0000,Capital Goods,Higher price volatility,board independence is below average; position in its 12-month range is above average,24.491147783521576,0.9766051180932508,0.364,1,0.507
+OSEA.N0000,Real Estate Management & Development,Higher price volatility,price volatility is above average; sensitivity to market moves is above average,32.651193544715994,1.5235620341800271,0.556,1,0.628
+SINS.N0000,Retailing,Higher price volatility,sensitivity to market moves is above average; price volatility is above average,37.88682271651416,1.8324529666170954,0.5,1,0.205
+SUN.N0000,"Food, Beverage & Tobacco",Higher price volatility,sensitivity to market moves is above average; price volatility is above average,27.423519638715266,1.3116617127505203,0.857,1,0.33
+CIC.N0000,Materials,Lower price volatility,position in its 12-month range is below average; board independence is above average,24.65257173527025,1.0771682180699536,1.0,1,0.175
+COMB.N0000,Banks,Lower price volatility,board independence is above average; price volatility is below average,17.724133198670177,0.879981153600275,1.0,1,0.416
+COMB.X0000,Banks,Lower price volatility,board independence is above average; price volatility is below average,17.56466015872856,0.7986251720616178,1.0,1,0.357
+DFCC.N0000,Banks,Lower price volatility,position in its 12-month range is below average; Big 4 auditor is above average,24.513470262214764,1.1012231705344417,0.8,1,0.255
+HHL.N0000,Capital Goods,Lower price volatility,position in its 12-month range is above average; price volatility is below average,20.86636854146907,0.9814548179573219,0.833,1,0.536
+HNB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is above average,16.667068385566264,0.7378118823998605,1.0,1,0.346
+HNB.X0000,Banks ,Lower price volatility,board independence is above average; Big 4 auditor is above average,21.872050117854307,1.0127119172345502,1.0,1,0.412
+JKH.N0000,Capital Goods,Lower price volatility,position in its 12-month range is below average; board independence is above average,21.6665880118591,0.9409362602779447,1.0,1,0.136
+LFIN.N0000,Diversified Financials,Lower price volatility,board independence is below average; sensitivity to market moves is below average,21.72050366703526,0.8686180341904522,0.6,1,0.505
+LOLC.N0000,Diversified Financials,Lower price volatility,board independence is below average; position in its 12-month range is below average,21.810954166953692,0.8105322026133115,0.4,1,0.124
+MELS.N0000,Food Beverage & Tobacco,Lower price volatility,position in its 12-month range is above average; price volatility is below average,16.41829431458127,0.6759497802673833,0.889,1,0.927
+NTB.N0000,Banks ,Lower price volatility,price volatility is below average; board independence is below average,18.86297253184773,0.8373406688712196,0.6,1,0.423
+SAMP.N0000,Banks ,Lower price volatility,price volatility is below average; sensitivity to market moves is below average,16.73097778173867,0.7015659605346357,0.889,1,0.516
+ACL.N0000,Capital Goods,Medium price volatility,Big 4 auditor is below average; board independence is below average,24.6908316636472,1.1674262532023816,0.333,0,0.555
+CCS.N0000,FOOD BEVERAGE & TOBACCO,Medium price volatility,Big 4 auditor is below average; position in its 12-month range is above average,23.004581506047554,0.881427303053771,0.714,0,0.522
+LIOC.N0000,Energy,Medium price volatility,Big 4 auditor is below average; sensitivity to market moves is below average,16.999806311671275,0.33091383924382856,0.5,0,0.068

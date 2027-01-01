@@ -1,7 +1,8 @@
 symbol,date,own_return,market_return,score,price_ratio,action
-LIOC.N0000,2026-03-03,0.019,-0.053,9.6,1.019,flagged only: needs a human check
-SINS.N0000,2026-03-24,0.138,0.036,8.5,1.148,flagged only: needs a human check
-SAMP.N0000,2026-03-31,-0.068,0.003,-10.9,0.934,flagged only: needs a human check
+LIOC.N0000,2026-03-03,0.019,-0.053,10.3,1.019,flagged only: needs a human check
+SINS.N0000,2026-03-20,0.097,0.018,8.0,1.101,flagged only: needs a human check
+SINS.N0000,2026-03-24,0.138,0.036,10.3,1.148,flagged only: needs a human check
+SAMP.N0000,2026-03-31,-0.068,0.003,-10.5,0.934,flagged only: needs a human check
 COMB.X0000,2026-04-02,-0.043,0.0,-8.5,0.958,flagged only: needs a human check
 DFCC.N0000,2026-10-28,0.057,0.011,8.0,1.059,flagged only: needs a human check
 DIAL.N0000,2026-12-17,-0.067,-0.003,-10.1,0.935,flagged only: needs a human check
